@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Scan</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:#00ff00;
+    font-family: monospace;
+    text-align:center;
+}
+.container{
+    padding:20px;
+}
+img{
+    width:85%;
+    max-width:350px;
+    border:3px solid red;
+    margin:15px 0;
+}
+.scan{
+    font-size:18px;
+    animation: blink 1s infinite;
+}
+@keyframes blink{
+    50%{opacity:0;}
+}
+.red{
+    color:red;
+    font-size:32px;
+    font-weight:bold;
+}
+.hacked{
+    color:red;
+    font-size:48px;
+    font-weight:bold;
+    animation: jump 0.6s infinite;
+}
+@keyframes jump{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h2>Initializing Scan...</h2>
+<p>Victim Name: <b>F Omur</b></p>
+
+<img src="photo.jpg" alt="target">
+
+<p class="scan">Scanning Device...</p>
+<p class="scan">Accessing Facebook Database...</p>
+<p class="scan">Decrypting Password Hash...</p>
+<p class="scan">Verifying Account...</p>
+
+<br>
+
+<div class="red">FACEBOOK ACCOUNT</div>
+<div class="red">HACKED</div>
+
+<br><br>
+
+<div class="hacked">HACKED</div>
+
+</div>
+</body>
+</html>
